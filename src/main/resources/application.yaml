@@ -1,0 +1,14 @@
+spring:
+  application :
+    name : RuleEngine
+
+  app:
+    ruleOrder :
+      -AGE
+      -BALANCE
+      -COUNTRY
+
+    ruleStatus :
+      AGE : ENABLED
+      BALANCE : DISABLED
+      COUNTRY : ENABLED
